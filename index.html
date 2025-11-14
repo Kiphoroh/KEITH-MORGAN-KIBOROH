@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student ID Card Generator</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        
+        .id-card-container {
+            width: 3.4in; /* Standard LANDSCAPE ID card width */
+            height: 2.1in; /* Standard LANDSCAPE ID card height */
+            box-sizing: border-box;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: flex-start;
+            padding: 0.35rem;
+            border: 1px solid #e2e8f0;
+            font-family: 'Roboto', Arial, sans-serif;
+        }
+
+        .id-card-container img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+        
+        .modern-button {
+            background-color: transparent;
+            color: #4F46E5;
+            padding: 0.6rem 1.2rem;
+            border-radius: 9999px;
+            cursor: pointer;
+            display: inline-block;
+            text-align: center;
+            font-size: 0.875rem;
+            font-weight: 600;
+            transition: all 0.15s ease-out;
+            border: 2px solid #4F46E5;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            box-shadow: 0 4px #4338CA;
+            position: relative;
+            top: 0;
+        }
+
+        .modern-button:hover {
+            background-color: #4F46E5;
+            color: #fff;
+            top: 2px;
+            box-shadow: 0 2px #4338CA;
+        }
+        
+        .modern-button:active {
+            top: 4px;
+            box-shadow: 0 0 #4338CA;
+        }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/"
+  }
+}
+</script>
+</head>
+<body>
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+{
+  "name": "Student ID Card Generator",
+  "description": "A web application to create, customize, and download student ID cards in PNG and PDF formats. Users can upload logos, photos, and signatures, and fill in student details to generate a professional-looking ID card.",
+  "requestFramePermissions": []
+}
